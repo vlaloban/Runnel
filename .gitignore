@@ -1,0 +1,17 @@
+.DS_Store
+/build/
+.build/
+*.app/
+*.zip
+*.dmg
+*.json
+*.pem
+*.p8
+*.p12
+*.key
+*.ovpn
+identity*
+known_hosts
+.env*
+xcuserdata/
+__pycache__/
